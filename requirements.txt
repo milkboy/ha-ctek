@@ -6,7 +6,7 @@ idna>=3.21
 mypy==2.4.1
 pip>=26.3
 pre-commit==4.7.0
-pylint==4.1.5
+pylint==4.2.1
 pymarkdownlnt==0.9.42
 pytest-homeassistant-custom-component==0.13.375
 ruff==0.17.6
