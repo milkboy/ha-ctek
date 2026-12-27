@@ -6,7 +6,7 @@ Home Assistant custom integration for CTEK EV chargers. Communicates with the CT
 
 - `dev` — default branch; all development and releases (pre-release and stable) happen here
 - Feature branches should be cut from `dev` and target `dev` in PRs
-- There is no `main` branch. One existed historically (stable releases up through `0.0.10` were merged there and tagged from it), but it was deleted at some point without the release flow being updated; every release since `0.0.11-alpha1` has in practice been tagged straight off `dev`. This doc now reflects that as the intended flow.
+- There is no `main` branch; every release is tagged from `dev`
 
 ## Release flow
 
